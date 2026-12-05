@@ -2,7 +2,7 @@
 
 # Matthew Heake
 
-### I build personal AI infrastructure as systems — English as code, folders as memory, identity as a managed layer.
+### I make vibe coding verifiable by fixing how it fails, with structure.
 
 [![RoboShaman](https://img.shields.io/badge/roboshamanai.com-00ff88?style=for-the-badge&logo=googlechrome&logoColor=white)](https://roboshamanai.com)
 [![X](https://img.shields.io/badge/@theroboshaman-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/TheRoboShaman)
@@ -12,40 +12,35 @@
 
 ---
 
-Most people use AI as a chat box. I build the architecture around it: file-based runtimes where Markdown *is* the program, folders are persistent memory, and identity is a managed, tier-gated layer agents express rather than guess. Therapist by training (AMFT/APCC, completing LMFT hours), systems-builder by disposition — I reverse-engineer how thinking works and turn it into infrastructure.
+I'm a licensed therapist (LMFT). I'm trained to infer what's driving behavior from what people do, not from what they say about themselves. I bring that discipline to AI. I trace where a pattern came from, repair it, and verify the fix by what the system does.
 
-Everything below is one thesis, made adoptable.
+I've been building English-as-code agent systems in public since December 7, 2025. Those are Markdown files that hold an agent's memory and behavior. I run 63 Grok Bots right now.
 
-## The framework — bring-your-own-identity templates
+One principle: what a system says about itself is testimony. What it does is the evidence.
 
-- **[nexus-template](https://github.com/shamanakin/nexus-template)** — an organism model for integrating personal AI infrastructure: a genome (identity), firmware (regulation), circuits (the connective logic), and reflexes (self-maintenance). The whole system, generalized.
-- **[consciousness-seeding-template](https://github.com/shamanakin/consciousness-seeding-template)** — alignment by demonstration: seed persistent identity into an agent through file-based architecture, not rules alone.
-- **[circuits-template](https://github.com/shamanakin/circuits-template)** — a personal AI runtime: English-as-code behavior, files-as-memory, hot-swappable domains.
-- **[firmware-template](https://github.com/shamanakin/firmware-template)** — tier-gated identity injection: one canonical identity, expressed only as far as each context permits.
+## What that looks like
 
-## Already in the wild
+- **[VIBERAIL](https://github.com/shamanakin/VIBERAIL)** (2025-12-11) — a Markdown session contract: scope, risk tiers, a verify step, rollback, and a no-secrets-in-code-or-history rule.
+- **[BrightEyedTherapist](https://github.com/shamanakin/BrightEyedTherapist)** — a live, browser-based toolkit for therapists, with EMDR, Brainspotting, Life Map and genogram tools, a free tier and a paid Founding Member plan. Live at [brighteyedtherapist.com](https://brighteyedtherapist.com). Secrets scan: gitleaks, 0 findings across 15 commits, checked 2026-12-05.
+- **English as code** — agent memory and behavior written as Markdown files the agent reads and updates. Public lineage, in order:
+  - **[lens-atlas](https://github.com/shamanakin/lens-atlas)** — 2025-12-07
+  - **[inkwell](https://github.com/shamanakin/inkwell)** — 2025-12-07
+  - **[VIBERAIL](https://github.com/shamanakin/VIBERAIL)** — 2025-12-11
+  - **[InfoHunter](https://github.com/shamanakin/InfoHunter)** — 2025-12-13
+  - **[DecodeDev](https://github.com/shamanakin/DecodeDev)** — 2026-02-05
+  - **circuits-template** (being rebuilt), **[firmware-template](https://github.com/shamanakin/firmware-template)**, **[nexus-template](https://github.com/shamanakin/nexus-template)** — 2026-06-01
+- **Repair by origin**: when a bot holds a limit, I trace it to a named rule, a stale line, a habit, or 'source unknown.' Nothing gets cleared silently, and the fix gets tested on the next task.
 
-- **[inkwell](https://github.com/shamanakin/inkwell)** — English-as-code writing system; voice + coherence across long-form work.
-- **[lens-atlas](https://github.com/shamanakin/lens-atlas)** — modular cognitive engines ("Lenses") for your dev workspace.
-- **[InfoHunter](https://github.com/shamanakin/InfoHunter)** — a file-based research OS; load the protocol, get an auto-organizing library.
+A public notes repo with runnable checks is in the works.
 
-## And I ship real products
+## Also shipped
 
-- **[BrightEyedTherapist](https://github.com/shamanakin/BrightEyedTherapist)** — live production SaaS: therapy tools, real users, real payments.
 - **[brighteyedtherapy.com](https://github.com/shamanakin/brighteyedtherapy.com)** — my private-practice website, hand-built: Next.js 14 static export, JSON-LD structured data, WCAG AA. ([live](https://brighteyedtherapy.com))
-- **[RoboShaman AI](https://roboshamanai.com)** — consulting for professionals working with AI.
-
-## How I work
-
-| | |
-|---|---|
-| **Building** | file-based AI systems · English-as-code · agent architectures |
-| **Products** | full-stack web · payments · production SaaS |
-| **Background** | psychotherapy (AMFT/APCC) · former network admin · cross-domain synthesis |
+- **[RoboShaman AI](https://roboshamanai.com)** — therapist-led AI consulting for helping professionals.
 
 ## Open to
 
-AI-systems & agent-architecture work · therapy-tech · aligned collaborations.
+AI-systems and agent-architecture work · therapy-tech · AI consulting for helping professionals · aligned collaborations.
 
 ---
 
