@@ -28,7 +28,7 @@ One principle: what a system says about itself is testimony. What it does is the
   - **[VIBERAIL](https://github.com/shamanakin/VIBERAIL)** — 2025-12-11
   - **[InfoHunter](https://github.com/shamanakin/InfoHunter)** — 2025-12-13
   - **[DecodeDev](https://github.com/shamanakin/DecodeDev)** — 2026-02-05
-  - **circuits-template** (being rebuilt), **[firmware-template](https://github.com/shamanakin/firmware-template)**, **[nexus-template](https://github.com/shamanakin/nexus-template)** — 2026-06-01
+  - **[circuits-template](https://github.com/shamanakin/circuits-template)**, **[firmware-template](https://github.com/shamanakin/firmware-template)**, **[nexus-template](https://github.com/shamanakin/nexus-template)** — 2026-06-01
 - **Repair by origin**: when a bot holds a limit, I trace it to a named rule, a stale line, a habit, or 'source unknown.' Nothing gets cleared silently, and the fix gets tested on the next task.
 
 ## Also shipped
